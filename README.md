@@ -1,5 +1,5 @@
 # One-Color Triangle Packings in Multigraphs
 
-Chengshuo Qiao, Zhijun Lu, and Qirui Ying
+## Abstract
 
-[Read the paper (PDF, 13 pages)](multigraph.pdf)
+For a red–blue coloring of a loopless multigraph $G$, a *one-color triangle packing* is a set of pairwise edge-disjoint triangles all of which are red or all of which are blue. In this paper, we generalize the result on Jacobson’s problem for simple graphs to multigraphs. For all sufficiently large $n$, we determine the minimum size of a largest one-color triangle packing over all red–blue colorings of all multigraphs of order $n$ with a given number of edges and maximum multiplicity at most $\mu$. We consider both the case where parallel edges may receive different colors and the case where they are required to receive the same color. The lower bound on $n$ is independent of $\mu$. We also characterize the extremal colorings at and above the five-partite threshold and determine the corresponding Ramsey numbers. To prove these results, we use simultaneous rounding, sampling and a redistribution of parallel edges. For an arbitrary fixed multigraph, we give a joint dual formula with a uniform additive error.
